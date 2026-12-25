@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Halalli | Python Developer &amp; Aspiring Data Analyst</title>
+    <meta name="color-scheme" content="light dark">
+    <script>
+        try {
+            var stored = localStorage.getItem('color-scheme');
+            document.querySelector('meta[name="color-scheme"]').content = (stored === 'light' || stored === 'dark') ? stored : 'light dark';
+        } catch (e) {}
+    </script>
+    <meta name="theme-color" content="#0a0b10" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+    <meta property="og:title" content="Sagar Halalli | Python Developer &amp; Aspiring Data Analyst">
+    <meta property="og:description" content="Projects, skills, certifications and contact details of Sagar Halalli.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230a0b10%22/><text x=%2250%22 y=%2268%22 font-family=%22monospace%22 font-size=%2252%22 font-weight=%22700%22 text-anchor=%22middle%22 fill=%22%23ff5722%22>SH</text></svg>">
+    <meta name="description" content="Portfolio of Sagar Halalli - Python Developer, C/C++ Programmer, DSA Enthusiast &amp; Aspiring Data Analyst.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <noscript><style>.loading-screen { display: none !important; }</style></noscript>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         1. LOADING SCREEN
+         ========================================================= -->
+    <div id="loading-screen" class="loading-screen" aria-hidden="true">
+        <div class="loader-content">
+            <div class="cyber-ring"></div>
+            <div class="loader-title">
+                <span class="letter">S</span>
+                <span class="letter">A</span>
+                <span class="letter">G</span>
+                <span class="letter">A</span>
+                <span class="letter">R</span>
+                <span class="space">&nbsp;</span>
+                <span class="letter">H</span>
+                <span class="letter">A</span>
+                <span class="letter">L</span>
+                <span class="letter">A</span>
+                <span class="letter">L</span>
+                <span class="letter">L</span>
+                <span class="letter">I</span>
+            </div>
+            <p class="loader-subtitle">&lt;INITIALIZING SYSTEM /&gt;</p>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="loading-progress"></div>
+            </div>
+            <span class="progress-text" id="progress-percent">0%</span>
+        </div>
+    </div>
+
+    <!-- Background Ambience -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div id="cursor-spotlight" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         2. NAVIGATION BAR
+         ========================================================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo" aria-label="Sagar Halalli home">
+                <span class="logo-text">SAGAR</span><span class="logo-accent">.DEV</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                    <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li class="nav-item"><a href="#dsa" class="nav-link">DSA</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher (follows system by default, persists override) -->
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">
+                    <span class="theme-option theme-option-light">
+                        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                        <span class="sr-only">Switch to light theme</span>
+                    </span>
+                    <span class="theme-option theme-option-dark">
+                        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                        <span class="sr-only">Switch to dark theme</span>
+                    </span>
+                </button>
+                <!-- Hamburger Menu Toggle (Mobile) -->
+                <button type="button" class="hamburger-menu" id="hamburger-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div id="nav-backdrop" class="nav-backdrop" hidden></div>
+
+    <main id="main">
+        <!-- =========================================================
+             3. HERO SECTION
+             ========================================================= -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span>Open for Developer &amp; Analyst Opportunities</span>
+                    </div>
+                    <h1 class="hero-greeting">Hi, I'm <span class="highlight-name">Sagar Halalli</span></h1>
+                    <h2 class="hero-subtitle">
+                        <span id="typing-text">Python Developer</span><span class="cursor-blink" aria-hidden="true">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        I build practical software projects, solve programming problems, and continuously improve my skills in Python, C, C++, DSA and data analytics.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Projects</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fa-regular fa-envelope" aria-hidden="true"></i> <span>Contact Me</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/sagar-halalli-49204239b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:sagarhalalli38@gmail.com" aria-label="Email Me">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Animated Visual Window -->
+                <div class="hero-visual">
+                    <div class="floating-badge badge-1">
+                        <i class="fa-brands fa-python" aria-hidden="true"></i> <span>Python Developer</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fa-solid fa-chart-line" aria-hidden="true"></i> <span>Data Analyst</span>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i class="fa-solid fa-code" aria-hidden="true"></i> <span>DSA &amp; C++</span>
+                    </div>
+
+                    <!-- Code Window Widget (always dark surface) -->
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-buttons" aria-hidden="true">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="window-title">sagar_profile.py</div>
+                            <button type="button" class="copy-code-btn" id="copy-code-btn" aria-label="Copy code snippet">
+                                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                                <span>Copy</span>
+                            </button>
+                        </div>
+                        <div class="window-body">
+                            <pre><code id="hero-code-snippet" class="language-python"><span class="keyword">class</span> <span class="class-name">SoftwareDeveloper</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(<span class="param">self</span>):
+        <span class="param">self</span>.name = <span class="string">"Sagar Halalli"</span>
+        <span class="param">self</span>.role = <span class="string">"Python &amp; Data Analyst"</span>
+        <span class="param">self</span>.languages = [<span class="string">"Python"</span>, <span class="string">"C"</span>, <span class="string">"C++"</span>]
+        <span class="param">self</span>.passions = [<span class="string">"DSA"</span>, <span class="string">"Analytics"</span>, <span class="string">"OOP"</span>]
+
+    <span class="keyword">def</span> <span class="function">get_status</span>(<span class="param">self</span>):
+        <span class="keyword">return</span> <span class="string">"Building, Learning &amp; Improving"</span>
+
+sagar = SoftwareDeveloper()
+<span class="function">print</span>(sagar.get_status())</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll down to About section">
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <!-- =========================================================
+             4. ABOUT ME
+             ========================================================= -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// WHO I AM</span>
+                    <h2>About <span class="highlight">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- About Profile Container -->
+                    <div class="about-image-wrapper reveal">
+                        <div class="image-frame">
+                            <!-- PLACEHOLDER: Replace .avatar-placeholder with <img src="assets/sagar.jpg" alt="Sagar Halalli" class="avatar-photo"> when ready -->
+                            <div class="avatar-placeholder">
+                                <div class="avatar-monogram" aria-hidden="true">
+                                    <span class="avatar-ring"></span>
+                                    <span class="avatar-initials">SH</span>
+                                </div>
+                                <span class="avatar-name">SAGAR HALALLI</span>
+                                <span class="avatar-role">CS &amp; Data Science · 2028</span>
+                            </div>
+                        </div>
+                        <div class="experience-card glass-panel">
+                            <i class="fa-solid fa-rocket icon-glow" aria-hidden="true"></i>
+                            <div>
+                                <h4>Driven &amp; Passionate</h4>
+                                <p>Continuous Learner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text reveal">
+                        <h3 class="about-heading">Problem Solver &amp; Tech Enthusiast</h3>
+                        <p class="about-p">
+                            Hello! I'm <strong>Sagar Halalli</strong>, a software developer with a strong foundation in <strong>Python, C, C++</strong>, and <strong>Data Structures &amp; Algorithms</strong>. I am enthusiastic about designing efficient solutions, building clean software applications, and diving deep into data analytics.
+                        </p>
+                        <p class="about-p">
+                            My journey in programming is fueled by curiosity and a relentless commitment to logical problem-solving. Whether structuring object-oriented systems or analyzing datasets, I prioritize writing clean, maintainable code.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+                                <div>
+                                    <strong>Programming Interests</strong>
+                                    <span>Python Automation, OOP Systems, DSA Solutions, Data Analysis</span>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
+                                <div>
+                                    <strong>Career Goal</strong>
+                                    <span>To excel as a Software Developer / Data Analyst delivering impactful technology.</span>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+                                <div>
+                                    <strong>Learning Mindset</strong>
+                                    <span>Consistent practice, expanding computer science fundamentals, and mastering new technologies.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Animated Stat Counters -->
+                <div class="stats-grid">
+                    <div class="stat-card glass-panel text-center reveal">
+                        <i class="fa-solid fa-code-commit stat-icon" aria-hidden="true"></i>
+                        <h3 class="stat-number" data-target="6">6</h3>
+                        <p class="stat-label">Projects Built</p>
+                    </div>
+
+                    <div class="stat-card glass-panel text-center reveal">
+                        <i class="fa-solid fa-terminal stat-icon" aria-hidden="true"></i>
+                        <h3 class="stat-number" data-target="3">3</h3>
+                        <p class="stat-label">Core Languages</p>
+                    </div>
+
+                    <div class="stat-card glass-panel text-center reveal">
+                        <i class="fa-solid fa-graduation-cap stat-icon" aria-hidden="true"></i>
+                        <h3 class="stat-number" data-target="2028">2028</h3>
+                        <p class="stat-label">Expected Graduation</p>
+                    </div>
+
+                    <div class="stat-card glass-panel text-center reveal">
+                        <i class="fa-solid fa-award stat-icon" aria-hidden="true"></i>
+                        <h3 class="stat-number" data-target="4">4</h3>
+                        <p class="stat-label">Certificates</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             5. SKILLS
+             ========================================================= -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// TECHNICAL STACK</span>
+                    <h2>My <span class="highlight">Skills</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <!-- Category 1: Programming Languages -->
+                    <div class="skill-category reveal">
+                        <h3 class="category-title"><i class="fa-solid fa-code" aria-hidden="true"></i> Programming Languages</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-brands fa-python skill-icon python" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>Python</h4>
+                                        <span class="skill-meta">Intermediate · 60%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="Python proficiency" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 60%;"></div>
+                                </div>
+                                <p class="skill-desc">Primary language for automation, backend logic, scripting, and data manipulation.</p>
+                            </div>
+
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-solid fa-c skill-icon c-lang" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>C Language</h4>
+                                        <span class="skill-meta">Solid Basics · 50%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="C Language proficiency" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 50%;"></div>
+                                </div>
+                                <p class="skill-desc">Procedural programming, memory management, pointers, and memory layout.</p>
+                            </div>
+
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <span class="skill-icon cpp cpp-glyph" aria-hidden="true">C++</span>
+                                    <div>
+                                        <h4>C++</h4>
+                                        <span class="skill-meta">Proficient · 70%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="C++ proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 70%;"></div>
+                                </div>
+                                <p class="skill-desc">Object-oriented programming, STL containers, and high-performance DSA implementations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Core Concepts & Analytics -->
+                    <div class="skill-category reveal">
+                        <h3 class="category-title"><i class="fa-solid fa-microchip" aria-hidden="true"></i> Computer Science &amp; Analytics</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-solid fa-sitemap skill-icon dsa" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>Data Structures &amp; Algorithms</h4>
+                                        <span class="skill-meta">Solid Basics · 55%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="DSA proficiency" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 55%;"></div>
+                                </div>
+                                <p class="skill-desc">Arrays, linked lists, stacks, queues, searching, sorting, and algorithmic problem solving.</p>
+                            </div>
+
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-solid fa-cubes skill-icon oop" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>Object-Oriented Programming</h4>
+                                        <span class="skill-meta">Intermediate · 60%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="OOP proficiency" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 60%;"></div>
+                                </div>
+                                <p class="skill-desc">Classes, objects, inheritance, polymorphism, encapsulation, and abstraction.</p>
+                            </div>
+
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-solid fa-chart-pie skill-icon analytics" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>Data Analytics</h4>
+                                        <span class="skill-meta">Intermediate · 58%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="Data Analytics proficiency" aria-valuenow="58" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 58%;"></div>
+                                </div>
+                                <p class="skill-desc">Data cleaning, statistics, reporting, and uncovering insights from structured datasets.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Web & Tools -->
+                    <div class="skill-category reveal">
+                        <h3 class="category-title"><i class="fa-solid fa-wrench" aria-hidden="true"></i> Web Technologies &amp; Version Control</h3>
+                        <div class="skills-grid skills-grid-4">
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-brands fa-git-alt skill-icon git" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>Git &amp; GitHub</h4>
+                                        <span class="skill-meta">Proficient · 70%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="Git and GitHub proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 70%;"></div>
+                                </div>
+                                <p class="skill-desc">Version control, branching, repository management, and collaboration workflows.</p>
+                            </div>
+
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-brands fa-html5 skill-icon html" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>HTML5</h4>
+                                        <span class="skill-meta">Solid Basics · 50%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="HTML5 proficiency" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 50%;"></div>
+                                </div>
+                                <p class="skill-desc">Semantic markup, accessibility fundamentals, and responsive page structure.</p>
+                            </div>
+
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-brands fa-css3-alt skill-icon css" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>CSS3</h4>
+                                        <span class="skill-meta">Intermediate · 65%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="CSS3 proficiency" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 65%;"></div>
+                                </div>
+                                <p class="skill-desc">Modern CSS Grid, Flexbox, keyframe animations, and responsive styling layouts.</p>
+                            </div>
+
+                            <div class="skill-card glass-panel">
+                                <div class="skill-header">
+                                    <i class="fa-brands fa-js skill-icon js" aria-hidden="true"></i>
+                                    <div>
+                                        <h4>JavaScript</h4>
+                                        <span class="skill-meta">Solid Basics · 55%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-level" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="level-bar" style="--level: 55%;"></div>
+                                </div>
+                                <p class="skill-desc">Client-side scripting, DOM manipulation, async operations, and interactivity.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             6. PROJECTS
+             ========================================================= -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// PORTFOLIO SHOWCASE</span>
+                    <h2>Featured <span class="highlight">Projects</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Interactive Filter Tabs -->
+                <div class="project-filters reveal" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All <span class="filter-count">6</span></button>
+                    <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+                    <button type="button" class="filter-btn" data-filter="dsa" aria-pressed="false">DSA &amp; OOP</button>
+                    <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">Machine Learning</button>
+                    <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; API</button>
+                </div>
+
+                <!-- ADD: set each GitHub button to its exact repository URL and add Live Demo buttons where hosted. -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1: File Organizer -->
+                    <article class="project-card glass-panel reveal" data-category="python">
+                        <div class="project-image">
+                            <div class="project-illustration file-org-bg">
+                                <i class="fa-solid fa-folder-tree" aria-hidden="true"></i>
+                            </div>
+                            <span class="project-type">Python Utility</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">File Organizer</h3>
+                            <p class="project-description">
+                                A Python-based automation project that scans target directories and automatically organizes files into appropriate sub-folders based on their extension types (documents, media, archives, etc.).
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">OS Module</span>
+                                <span class="tech-tag">Automation</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Health Care -->
+                    <article class="project-card glass-panel reveal" data-category="python">
+                        <div class="project-image">
+                            <div class="project-illustration healthcare-bg">
+                                <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
+                            </div>
+                            <span class="project-type">Management System</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Health Care System</h3>
+                            <p class="project-description">
+                                A healthcare-related software project designed to demonstrate structured programming, patient data recording, appointment scheduling logic, and problem-solving concepts.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Data Management</span>
+                                <span class="tech-tag">Logic Design</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Bank Account Management System -->
+                    <article class="project-card glass-panel reveal" data-category="python dsa">
+                        <div class="project-image">
+                            <div class="project-illustration bank-bg">
+                                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                            </div>
+                            <span class="project-type">OOP Architecture</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Bank Account Management System</h3>
+                            <p class="project-description">
+                                A comprehensive Python Object-Oriented Programming (OOP) project implementing account creation, deposits, withdrawals, fund transfers, transaction histories, and balance validation.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">OOP</span>
+                                <span class="tech-tag">Classes &amp; Objects</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Text Editor -->
+                    <article class="project-card glass-panel reveal" data-category="python dsa">
+                        <div class="project-image">
+                            <div class="project-illustration editor-bg">
+                                <i class="fa-solid fa-file-code" aria-hidden="true"></i>
+                            </div>
+                            <span class="project-type">DSA Application</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Text Editor with Undo</h3>
+                            <p class="project-description">
+                                A menu-driven text editing application demonstrating real-world applications of the Stack data structure to implement robust single &amp; multi-level undo/redo operation histories.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Stack DSA</span>
+                                <span class="tech-tag">Algorithms</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Road Risk Prediction -->
+                    <article class="project-card glass-panel reveal" data-category="python ml">
+                        <div class="project-image">
+                            <div class="project-illustration risk-bg">
+                                <i class="fa-solid fa-road" aria-hidden="true"></i>
+                            </div>
+                            <span class="project-type">Machine Learning</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Road Risk Prediction</h3>
+                            <!-- ADD: dataset used, model, and your accuracy / result -->
+                            <p class="project-description">
+                                A Python machine learning project that learns from past road data to predict how risky a road is, using data preprocessing and model training.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Machine Learning</span>
+                                <span class="tech-tag">Data Analysis</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: Movie Explorer -->
+                    <article class="project-card glass-panel reveal" data-category="python web">
+                        <div class="project-image">
+                            <div class="project-illustration movie-bg">
+                                <i class="fa-solid fa-film" aria-hidden="true"></i>
+                            </div>
+                            <span class="project-type">Web App</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Movie Explorer</h3>
+                            <!-- ADD: your favourite features, screenshots or demo link -->
+                            <p class="project-description">
+                                A movie search app with a Python FastAPI backend and an HTML frontend that fetches titles, posters and details from the OMDb API.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">FastAPI</span>
+                                <span class="tech-tag">REST API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             7. EDUCATION
+             ========================================================= -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// ACADEMIC JOURNEY</span>
+                    <h2>My <span class="highlight">Education</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1: B.E. -->
+                    <div class="timeline-item left reveal">
+                        <div class="timeline-dot" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-content glass-panel">
+                            <div class="timeline-header">
+                                <span class="timeline-badge">Undergraduate</span>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Expected 2028</span>
+                            </div>
+                            <h3 class="timeline-title">B.E. in Computer Science &amp; Engineering (Data Science)</h3>
+                            <h4 class="timeline-institution">Ballari Institute of Technology and Management</h4>
+                            <p class="timeline-text">
+                                <!-- ADD: CGPA / SGPA, favourite subjects, clubs -->
+                                Studying computer science with a data science specialisation, covering algorithms, software engineering and data analysis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2: Pre-University -->
+                    <div class="timeline-item right reveal">
+                        <div class="timeline-dot" aria-hidden="true"><i class="fa-solid fa-school"></i></div>
+                        <div class="timeline-content glass-panel">
+                            <div class="timeline-header">
+                                <span class="timeline-badge">Pre-University</span>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Completed</span>
+                            </div>
+                            <h3 class="timeline-title">Pre-University Education</h3>
+                            <h4 class="timeline-institution">Jnana Bandhu PU College · State Board</h4>
+                            <p class="timeline-text">
+                                <!-- ADD: stream, year and percentage -->
+                                Completed pre-university studies.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3: School -->
+                    <div class="timeline-item left reveal">
+                        <div class="timeline-dot" aria-hidden="true"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="timeline-content glass-panel">
+                            <div class="timeline-header">
+                                <span class="timeline-badge">High School</span>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Completed</span>
+                            </div>
+                            <h3 class="timeline-title">High School Education</h3>
+                            <h4 class="timeline-institution">Trinity Public &amp; High School · State Board</h4>
+                            <p class="timeline-text">
+                                <!-- ADD: year and percentage -->
+                                Completed secondary school education.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             8. CERTIFICATIONS
+             ========================================================= -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// ACCOMPLISHMENTS</span>
+                    <h2>Certifications &amp; <span class="highlight">Credentials</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <p class="section-lead text-center cert-section-lead reveal">
+                    Select a certificate to preview it.
+                </p>
+
+                <div class="certifications-grid cert-gallery">
+                    <button type="button" class="certificate-tile glass-panel reveal" data-cert-title="Introduction to Computers and Operating Systems and Security" data-cert-file="certificates/microsoft-os-security.png">
+                        <span class="certificate-tile-icon" aria-hidden="true"><i class="fa-brands fa-microsoft"></i></span>
+                        <span class="certificate-tile-number">01</span>
+                        <span class="certificate-tile-status">Available</span>
+                        <span class="certificate-tile-title">Introduction to Computers and Operating Systems and Security</span>
+                        <span class="certificate-tile-issuer">Microsoft via Coursera · Dec 2025</span>
+                        <span class="certificate-tile-action">Select to preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                    </button>
+
+                    <button type="button" class="certificate-tile glass-panel reveal" data-cert-title="MongoDB - The Complete Developer's Guide" data-cert-file="certificates/mongodb-developers-guide.png">
+                        <span class="certificate-tile-icon" aria-hidden="true"><i class="fa-solid fa-database"></i></span>
+                        <span class="certificate-tile-number">02</span>
+                        <span class="certificate-tile-status">Available</span>
+                        <span class="certificate-tile-title">MongoDB - The Complete Developer's Guide</span>
+                        <span class="certificate-tile-issuer">Udemy · Dec 2026</span>
+                        <span class="certificate-tile-action">Select to preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                    </button>
+
+                    <button type="button" class="certificate-tile glass-panel reveal" data-cert-title="Data Science: Complete Data Science &amp; Machine Learning" data-cert-file="certificates/data-science-ml.png">
+                        <span class="certificate-tile-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+                        <span class="certificate-tile-number">03</span>
+                        <span class="certificate-tile-status">Available</span>
+                        <span class="certificate-tile-title">Data Science: Complete Data Science &amp; Machine Learning</span>
+                        <span class="certificate-tile-issuer">Udemy · Jun 2026</span>
+                        <span class="certificate-tile-action">Select to preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                    </button>
+
+                    <button type="button" class="certificate-tile glass-panel reveal" data-cert-title="Introduction to Artificial Intelligence" data-cert-file="certificates/intro-to-ai.png">
+                        <span class="certificate-tile-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span>
+                        <span class="certificate-tile-number">04</span>
+                        <span class="certificate-tile-status">Available</span>
+                        <span class="certificate-tile-title">Introduction to Artificial Intelligence</span>
+                        <span class="certificate-tile-issuer">Infosys Springboard · Dec 2026</span>
+                        <span class="certificate-tile-action">Select to preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             9. DSA / LEARNING SECTION
+             ========================================================= -->
+        <section id="dsa" class="dsa-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// CONTINUOUS GROWTH</span>
+                    <h2>DSA &amp; Core <span class="highlight">Topics</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                <p class="section-lead text-center reveal">
+                    Concepts and algorithms I actively practice and apply in software problem solving:
+                </p>
+
+                <div class="dsa-summary reveal" id="dsa-summary" aria-label="DSA topic summary">
+                    <span class="dsa-pill mastered"><span class="pill-dot"></span> Comfortable: <strong id="count-mastered">7</strong></span>
+                    <span class="dsa-pill learning"><span class="pill-dot"></span> In Practice: <strong id="count-learning">3</strong></span>
+                    <span class="dsa-pill active"><span class="pill-dot"></span> Active: <strong id="count-active">1</strong></span>
+                </div>
+
+                <div class="dsa-grid">
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-layer-group dsa-icon" aria-hidden="true"></i>
+                        <h3>Arrays</h3>
+                        <p>Contiguous memory, two-pointer techniques, sliding window, and prefix sums.</p>
+                        <span class="dsa-tag mastered">Comfortable</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-font dsa-icon" aria-hidden="true"></i>
+                        <h3>Strings</h3>
+                        <p>Pattern searching, string manipulation, anagrams, and frequency mapping.</p>
+                        <span class="dsa-tag mastered">Comfortable</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-link dsa-icon" aria-hidden="true"></i>
+                        <h3>Linked Lists</h3>
+                        <p>Singly, doubly, and circular linked lists with pointer manipulation algorithms.</p>
+                        <span class="dsa-tag mastered">Comfortable</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-bars-staggered dsa-icon" aria-hidden="true"></i>
+                        <h3>Stack</h3>
+                        <p>LIFO operations, expression evaluation, matching parentheses, and undo logic.</p>
+                        <span class="dsa-tag mastered">Comfortable</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-right-left dsa-icon" aria-hidden="true"></i>
+                        <h3>Queue</h3>
+                        <p>FIFO queues, circular queues, priority queues, and buffer management.</p>
+                        <span class="dsa-tag mastered">Comfortable</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-arrow-down-short-wide dsa-icon" aria-hidden="true"></i>
+                        <h3>Sorting Algorithms</h3>
+                        <p>Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort.</p>
+                        <span class="dsa-tag learning">In Practice</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-magnifying-glass-chart dsa-icon" aria-hidden="true"></i>
+                        <h3>Searching Algorithms</h3>
+                        <p>Linear Search, Binary Search, search space reduction, and order statistics.</p>
+                        <span class="dsa-tag mastered">Comfortable</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-rotate dsa-icon" aria-hidden="true"></i>
+                        <h3>Recursion</h3>
+                        <p>Base cases, call stack tracking, divide &amp; conquer, and recursive trees.</p>
+                        <span class="dsa-tag learning">In Practice</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-code-branch dsa-icon" aria-hidden="true"></i>
+                        <h3>Backtracking</h3>
+                        <p>Combinatorial exploration, N-Queens problem, subset generation, and state trees.</p>
+                        <span class="dsa-tag learning">In Practice</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-cubes-stacked dsa-icon" aria-hidden="true"></i>
+                        <h3>OOP Principles</h3>
+                        <p>Encapsulation, Inheritance, Polymorphism, Data Abstraction, and SOLID ideas.</p>
+                        <span class="dsa-tag mastered">Comfortable</span>
+                    </div>
+
+                    <div class="dsa-card glass-panel reveal">
+                        <i class="fa-solid fa-terminal dsa-icon" aria-hidden="true"></i>
+                        <h3>LeetCode Practice</h3>
+                        <p>Consistent daily problem solving targeting clean code and optimal time/space complexity.</p>
+                        <span class="dsa-tag active">Active</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             10. GITHUB SECTION
+             ========================================================= -->
+        <section id="github" class="github-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// GITHUB</span>
+                    <h2>Check Out My <span class="highlight">Coding Journey</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="github-container glass-panel reveal">
+                    <div class="github-header text-center">
+                        <i class="fa-brands fa-github github-big-icon" aria-hidden="true"></i>
+                        <h3>Sagar Halalli on GitHub</h3>
+                        <p>Building repositories, committing code, and crafting software solutions.</p>
+                        <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-glow">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> Visit My GitHub Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             11. CONTACT SECTION
+             ========================================================= -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <span class="sub-title">// GET IN TOUCH</span>
+                    <h2>Contact <span class="highlight">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info Panel -->
+                    <div class="contact-info glass-panel reveal">
+                        <h3>Let's Connect &amp; Collaborate</h3>
+                        <p>
+                            I'm open to software development internships, entry-level developer roles, and data analytics opportunities. Feel free to send a message or connect via email.
+                        </p>
+
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="icon-box" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-text">
+                                    <h5>Email</h5>
+                                    <a href="mailto:sagarhalalli38@gmail.com">sagarhalalli38@gmail.com</a>
+                                </div>
+                                <button type="button" class="copy-email-btn" id="copy-email-btn" data-email="sagarhalalli38@gmail.com" aria-label="Copy email address" title="Copy email">
+                                    <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                                </button>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-box" aria-hidden="true"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div class="info-text">
+                                    <h5>LinkedIn</h5>
+                                    <a href="https://linkedin.com/in/sagar-halalli-49204239b" target="_blank" rel="noopener noreferrer">linkedin.com/in/sagar-halalli-49204239b</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-box" aria-hidden="true"><i class="fa-brands fa-github"></i></div>
+                                <div class="info-text">
+                                    <h5>GitHub</h5>
+                                    <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer">github.com/Sagarhalalli</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper glass-panel reveal">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user input-icon" aria-hidden="true"></i>
+                                    <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name" aria-describedby="name-error" required>
+                                </div>
+                                <span class="error-msg" id="name-error" role="alert">Please enter your name.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope input-icon" aria-hidden="true"></i>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" aria-describedby="email-error" required>
+                                </div>
+                                <span class="error-msg" id="email-error" role="alert">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-comment-dots input-icon textarea-icon" aria-hidden="true"></i>
+                                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." aria-describedby="message-error" required></textarea>
+                                </div>
+                                <span class="error-msg" id="message-error" role="alert">Please enter your message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         12. FOOTER
+         ========================================================= -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">SAGAR<span class="logo-accent">.DEV</span></a>
+                <p class="footer-tagline">"Building. Learning. Improving."</p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/Sagarhalalli" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://linkedin.com/in/sagar-halalli-49204239b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                <a href="mailto:sagarhalalli38@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Sagar Halalli. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button type="button" id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Notification Modal (Native <dialog>) -->
+    <dialog id="notification-modal" class="modal-dialog glass-panel text-center" aria-labelledby="modal-title" closedby="any">
+        <div class="modal-icon" id="modal-icon" aria-hidden="true"><i class="fa-solid fa-circle-check"></i></div>
+        <h1 id="modal-title">Message Sent!</h1>
+        <p id="modal-message">Thank you for reaching out, Sagar will get back to you soon.</p>
+        <form method="dialog">
+            <button type="submit" class="btn btn-primary" autofocus>Close</button>
+        </form>
+    </dialog>
+
+    <!-- Certificate Preview Modal (Native <dialog>) -->
+    <dialog id="certificate-preview-modal" class="modal-dialog certificate-preview-card glass-panel" aria-labelledby="certificate-preview-title" closedby="any">
+        <div class="certificate-preview-header">
+            <h1 id="certificate-preview-title">Certificate Preview</h1>
+            <div class="certificate-preview-actions">
+                <a id="certificate-open-link" class="btn btn-sm btn-outline" target="_blank" rel="noopener noreferrer" hidden>
+                    <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i> Open
+                </a>
+                <form method="dialog">
+                    <button type="submit" class="certificate-preview-close" aria-label="Close certificate preview" autofocus>
+                        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <p id="certificate-preview-empty" class="certificate-preview-empty">
+            This slot is ready for your certificate. Add the PDF or image path in this tile's <code>data-cert-file</code> attribute, then place that file inside the <code>certificates</code> folder.
+        </p>
+        <img id="certificate-preview-image" class="certificate-preview-image" alt="" hidden>
+        <iframe id="certificate-preview-frame" class="certificate-preview-frame" title="Selected certificate" hidden></iframe>
+    </dialog>
+
+    <!-- Toast for Copy Feedback -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>
