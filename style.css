@@ -2075,3 +2075,11 @@ textarea:focus-visible {
 }
 
 .github-header { margin-bottom: 0; }
+
+/* Keep the hero inside narrow phone screens */
+.hero-content, .hero-visual { min-width: 0; max-width: 100%; }
+.code-window { max-width: 100%; }
+.code-window pre { overflow-x: auto; }
+@media (max-width: 1024px) {
+    :has(> .hero-content) { grid-template-columns: minmax(0, 1fr); }
+}
