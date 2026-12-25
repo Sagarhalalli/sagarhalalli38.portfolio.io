@@ -1,4 +1,6 @@
-/* SAGAR HALALLI - PORTFOLIO INTERACTIVITY & ANIMATIONS (VANILLA JS) */
+/* ==========================================================================
+   SAGAR HALALLI - PORTFOLIO INTERACTIVITY & ANIMATIONS (VANILLA JS)
+   ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
     const REDUCE_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -11,7 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const yearEl = document.getElementById('current-year');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-    /* 1. LOADING SCREEN */
+    /* --------------------------------------------------------------------------
+       1. LOADING SCREEN
+       -------------------------------------------------------------------------- */
     const loadingScreen = document.getElementById('loading-screen');
     const progressBar = document.getElementById('loading-progress');
     const progressPercent = document.getElementById('progress-percent');
