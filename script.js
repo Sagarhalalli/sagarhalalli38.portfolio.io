@@ -137,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 p.y += p.vy;
                 ctx.beginPath();
                 ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                ctx.fillStyle = 'rgba(255, 87, 34, 0.34)';
+                ctx.fillStyle = 'rgba(168, 85, 247, 0.34)';
                 ctx.fill();
             }
             for (let a = 0; a < particles.length; a++) {
@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     const dy = particles[a].y - particles[b].y;
                     const distSq = dx * dx + dy * dy;
                     if (distSq < 12000) {
-                        ctx.strokeStyle = `rgba(255, 87, 34, ${(1 - distSq / 12000) * 0.14})`;
+                        ctx.strokeStyle = `rgba(168, 85, 247, ${(1 - distSq / 12000) * 0.14})`;
                         ctx.beginPath();
                         ctx.moveTo(particles[a].x, particles[a].y);
                         ctx.lineTo(particles[b].x, particles[b].y);
